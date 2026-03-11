@@ -97,7 +97,7 @@
 
 ## 💡 Quote I Live By
 
-> “Code. Learn. Build. Repeat.” 🚀
+> “Keep learning, keep climbing.” 
 
 ---
 
